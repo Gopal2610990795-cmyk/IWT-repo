@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<body style="font-family:Arial; font-size:12px;">
+<h1 style="text-align:center;color:#1565C0;font-size:22px;">
+    Student Registration Form
+</h1>
+<p style="text-align:center;color:#00897B;">
+    Fill in your details to complete college registration.
+</p>
+<form>
+<table border="1" width="100%" cellpadding="4" cellspacing="0"
+       style="background-color:#E3F2FD;border-collapse:collapse;">
+<tr>
+<td colspan="2">
+<h3 style="color:#6A1B9A;margin:2px;">Personal Information</h3>
+</td>
+</tr><tr>
+<td width="50%">Full Name:<br>
+<input type="text" name="fullname" placeholder="Full name"
+style="width:95%;" required></td>
+<td width="50%">Email:<br>
+<input type="email" name="email" placeholder="Email address"
+style="width:95%;" required></td>
+</tr>
+<tr>
+<td>Password:<br>
+<input type="password" name="password" placeholder="Password"
+style="width:95%;" required></td>
+<td>Date of Birth:<br>
+<input type="date" name="dob" style="width:95%;" required></td>
+</tr>
+<tr>
+<td>Phone Number:<br>
+<input type="tel" name="phone" placeholder="Phone number"
+style="width:95%;"></td>
+<td>Gender:<br>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other</td>
+</tr><tr>
+<td>Alternate Phone:<br>
+<input type="tel" name="alternatephone" placeholder="Optional number"
+style="width:95%;"></td>
+<td>Blood Group:<br>
+<select name="bloodgroup" style="width:98%;">
+<option value="">Select Group</option>
+<option>A+</option><option>A-</option>
+<option>B+</option><option>B-</option>
+<option>O+</option><option>O-</option>
+<option>AB+</option><option>AB-</option>
+</select></td>
+</tr><tr>
+<td colspan="2">
+<h3 style="color:#00838F;margin:2px;">Academic Information</h3>
+</td>
+</tr>
+<tr>
+<td>Course:<br>
+<select name="course" style="width:98%;" required>
+<option value="">Select Course</option>
+<option>B.Tech</option><option>BCA</option>
+<option>BBA</option><option>B.Sc</option><option>B.Com</option>
+</select></td>
+<td>Department:<br>
+<select name="department" style="width:98%;" required>
+<option value="">Select Department</option>
+<option>Computer Science</option>
+<option>Information Technology</option>
+<option>Electronics</option>
+<option>Mechanical</option><option>Civil</option>
+</select></td>
+</tr>
+<tr>
+<td>Year of Study:<br>
+<select name="year" style="width:98%;" required>
+<option value="">Select Year</option>
+<option>First Year</option><option>Second Year</option>
+<option>Third Year</option><option>Fourth Year</option>
+</select></td>
+<td>Previous Qualification:<br>
+<input type="text" name="qualification" placeholder="e.g. Class 12"
+style="width:95%;"></td>
+</tr>
+<tr>
+<td>Nationality:<br>
+<input type="text" name="nationality" value="Indian"
+style="width:95%;"></td>
+<td>Admission Type:<br>
+<select name="admission" style="width:98%;">
+<option>Regular</option>
+<option>Management Quota</option>
+<option>Transfer Admission</option>
+</select></td>
+</tr>
+<tr>
+<td colspan="2">
+<h3 style="color:#AD1457;margin:2px;">Address Information</h3>
+</td>
+</tr>
+<tr>
+<td>City:<br>
+<input type="text" name="city" placeholder="City"
+style="width:95%;"></td>
+<td>State:<br>
+<select name="state" style="width:98%;">
+<option value="">Select State</option>
+<option>Punjab</option><option>Haryana</option>
+<option>Delhi</option><option>Uttar Pradesh</option>
+<option>Rajasthan</option><option>Other</option>
+</select></td>
+</tr>
+<tr>
+<td colspan="2">
+Address:<br>
+<input type="text" name="address" placeholder="Full address"
+style="width:98%;">
+&nbsp; PIN Code:
+<input type="text" name="pincode" placeholder="PIN" size="8">
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<h3 style="color:#AD1457;margin:2px;">Interests and Hobbies</h3>
+<input type="checkbox" name="interests" value="Coding"> Coding
+<input type="checkbox" name="interests" value="Gaming"> Gaming
+<input type="checkbox" name="interests" value="Sports"> Sports
+<input type="checkbox" name="interests" value="Music"> Music
+<input type="checkbox" name="interests" value="Art"> Art
+</td>
+</tr>
+<tr>
+<td colspan="2">
+About Yourself:<br>
+<input type="text" name="about" placeholder="Your interests and goals"
+style="width:98%;">
+</td>
+</tr>
+<tr>
+<td colspan="2" style="font-size:11px;">
+<input type="checkbox" name="declaration" required>
+I confirm that the information provided above is correct.
+</td>
+</tr>
+<tr>
+<td colspan="2" style="text-align:center;">
+<button type="submit"
+style="background-color:green;color:white;padding:5px 15px;">
+Register
+</button>
+<button type="reset"
+style="background-color:red;color:white;padding:5px 15px;">
+Reset
+</button>
+</td>
+</tr>
+</table>
+</form>
+<p style="text-align:center;color:#1565C0;">
+&copy; 2026 Student Registration Portal
+</p>
+</body>
+</html>
+
