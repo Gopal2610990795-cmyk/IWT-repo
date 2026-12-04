@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Connect Student Portal</title>
+</head>
+<body>
+    <header>
+        <h1 align="center" style="color: darkblue;">
+        College Connect Student Portal
+        </h1>
+        <p align="center">Welcome to the Student Portal</p>
+        <hr>
+    </header>
+    <nav align="center">
+        <a href="#home">Home</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#notices">Notices</a> |
+        <a href="#login">Login</a>
+    </nav>
+    <hr>
+<section id="home">
+        <h2 style="color: darkgreen;">Welcome Students</h2>
+        <p>
+            Access course details, attendance, assignments,
+            and important college announcements.
+        </p>
+    </section>
+<section id="courses">
+        <h2 style="color: darkgreen;">Courses and Departments</h2>
+<table border="1" width="100%" cellpadding="4">
+            <tr>
+                <th>Course</th>
+                <th>Department</th>
+                <th>Duration</th>
+            </tr>
+            <tr>
+                <td>B.Tech</td>
+                <td>Computer Science</td>
+                <td>4 Years</td>
+            </tr>
+            <tr>
+                <td>BCA</td>
+                <td>Computer Applications</td>
+                <td>3 Years</td>
+            </tr>
+            <tr>
+                <td>BBA</td>
+                <td>Management</td>
+                <td>3 Years</td>
+            </tr>
+        </table>
+    </section>
+    <img src="Screenshot 2026-10-15 140804.png" alt="Notices" height="300px" width="300px" align="right">
+<section id="notices">
+        <h2 style="color: darkgreen;">College Notices</h2>
+
+        <h3 style="color: darkorange;">Examination Notice</h3>
+        <p>Check the examination timetable and carry your college ID.</p>
+
+        <h3 style="color: darkorange;">College Fest</h3>
+        <p>Participate in cultural, technical, and sports activities.</p>
+    </section>
+    <section id="login">
+        <h2 style="color: darkgreen;">Student Login</h2>
+<form onsubmit="event.preventDefault(); alert('Demo login submitted!');">
+            <label for="studentid">Student ID:</label>
+            <input type="text" id="studentid" name="studentid"
+                   required minlength="4">
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password"
+                   required minlength="8">
+            <br><br>
+
+            <button type="submit">Login</button>
+            <button type="reset">Reset</button>
+        </form>
+ </section>
+<hr><footer align="center">
+        <p>ABC College Student Portal &copy; 2026</p>
+    </footer>
+</body>
+</html>
+
