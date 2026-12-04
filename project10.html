@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ABC College Student Portal for courses, attendance, notices, and student login.">
+    <meta name="keywords" content="ABC College, student portal, courses, attendance, college notices">
+    <title>College Student Portal</title>
+</head>
+<body>
+    <header>
+        <h1 align="center" style="color:blue;">
+            College Student Portal
+        </h1>
+        <p align="center">Welcome to the Student Portal</p>
+        <hr>
+    </header>
+    <nav align="center" aria-label="Main Navigation">
+        <a href="#home">Home</a> |
+        <a href="#dashboard">Dashboard</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#notices">Notices</a> |
+        <a href="#login">Login</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+    <hr>
+    <main>
+        <section id="home">
+            <h2 style="color:green;">Welcome Students</h2>
+            <p>
+                Access academic information, courses, attendance,
+                assignments, and college announcements in one place.
+            </p>
+        </section>
+        <section id="dashboard">
+            <h2 style="color:purple;">Student Dashboard</h2>
+            <table border="1" width="100%" cellpadding="4">
+                <caption>Academic Summary</caption>
+                <tr>
+                    <th>Item</th>
+                    <th>Details</th>
+                </tr>
+                <tr>
+                    <th >Courses</th>
+                    <td>5 Courses</td>
+                </tr>
+                <tr>
+                    <th>Attendance</th>
+                    <td>85%</td>
+                </tr>
+                <tr>
+                    <th >Assignments</th>
+                    <td>3 Pending</td>
+                </tr>
+            </table>
+        </section>
+<img src="Screenshot 2026-10-15 142145.png" alt="Img" height="180px" width="280px" align="right">
+        <section id="notices">
+            <h2 style="color:darkred;">College Notices</h2>
+
+            <h3 style="color:orangered;">Examination Notice</h3>
+            <p>Check the timetable and bring your college ID.Also login to your respective emails.</p>
+        </section>
+        <section id="login">
+            <h2 style="color:teal;">Student Login</h2>
+            <form onsubmit="event.preventDefault();
+                document.getElementById('message').textContent =
+                'Demo form submitted.';">
+                <fieldset>
+                    <legend>Login Details</legend>
+                    <label for="studentid">Student ID:</label>
+                    <input type="text" id="studentid" name="studentid"
+                           required minlength="4" autocomplete="username">
+                    <br><br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email"
+                           required autocomplete="email">
+                    <br><br>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password"
+                           required minlength="8"
+                           autocomplete="current-password">
+                    <br><br>
+                    <button type="submit">Login</button>
+                    <button type="reset">Reset</button>
+                </fieldset>
+            </form>
+            <p id="massage" role="status" aria-live="polite"></p>
+        </section>
+        <section id="contact">
+            <h2 style="color:green;">Contact Information</h2>
+            <p><strong>Email:</strong>
+                <a href="mailto:info@collegestudentconnect.example">
+                    info@collegestudentsonnect.example
+                </a>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p align="center" style="color:blue;">
+            <strong>ABC College Student Portal &copy; 2026</strong>
+        </p>
+    </footer>
+</body>
+</html>
+
