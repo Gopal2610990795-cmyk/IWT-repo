@@ -1,0 +1,288 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    color: #333;
+    font-size: 1rem;
+}
+
+header {
+    background-color: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+header p {
+    font-size: 1rem;
+}
+
+nav {
+    background-color: #23476b;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    color: #ffb74d;
+}
+
+.breaking {
+    background-color: #ffb74d;
+    padding: 1rem 5vw;
+    text-align: center;
+}
+
+.breaking h3 {
+    color: #9c2f00;
+    margin: 0.3rem;
+}
+
+main {
+    display: flex;
+    gap: 2rem;
+    width: 90%;
+    margin: 2rem auto;
+    align-items: flex-start;
+}
+
+.news-section {
+    flex: 3;
+    min-width: 0;
+}
+
+.news-section h2,
+aside h2 {
+    color: #142d4e;
+}
+
+.news-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.news-card {
+    background-color: white;
+    width: 45%;
+    flex: 1 1 250px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+.news-card img {
+    width: 100%;
+    height: 12rem;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 1rem;
+}
+
+.category {
+    background-color: #ffb74d;
+    color: #333;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+.news-content h3 {
+    color: #142d4e;
+    font-size: 1.2rem;
+}
+
+.news-content p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+aside {
+    flex: 1;
+    min-width: 200px;
+    background-color: white;
+    padding: 1.2rem;
+    border-radius: 8px;
+}
+
+aside li {
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.fact {
+    background-color: #e8f1fa;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border-left: 4px solid #ff9800;
+    border-radius: 5px;
+}
+
+.fact h3 {
+    color: #23476b;
+    margin-top: 0;
+}
+
+.fact p {
+    line-height: 1.5;
+}
+
+.knowledge {
+    width: 90%;
+    margin: 2rem auto;
+}
+
+.knowledge h2 {
+    color: #142d4e;
+    text-align: center;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.knowledge-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.knowledge-card {
+    background-color: white;
+    flex: 1 1 250px;
+    padding: 1.3rem;
+    border-radius: 8px;
+    border-top: 5px solid #ff9800;
+}
+
+.knowledge-card h3 {
+    color: #23476b;
+}
+
+.knowledge-card p {
+    line-height: 1.6;
+}
+
+.editorial {
+    background-color: #fff0d9;
+    padding: 2rem 5vw;
+    margin-top: 2rem;
+    line-height: 1.7;
+}
+
+.editorial h2 {
+    color: #9c2f00;
+}
+
+.newsletter {
+    background-color: #dce8f3;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.newsletter h2 {
+    color: #142d4e;
+}
+
+footer {
+    background-color: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Tablet breakpoint */
+@media (max-width: 900px) {
+    main {
+        width: 94%;
+        gap: 1rem;
+    }
+
+    .news-container {
+        gap: 1rem;
+    }
+
+    .news-card {
+        flex-basis: 220px;
+    }
+
+    aside {
+        min-width: 180px;
+    }
+
+    .knowledge {
+        width: 94%;
+    }
+}
+
+/* Mobile breakpoint */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav {
+        gap: 1rem;
+        padding: 0.8rem;
+    }
+
+    main {
+        flex-direction: column;
+        width: 92%;
+    }
+
+    .news-section,
+    aside {
+        width: 100%;
+    }
+
+    .news-container {
+        flex-direction: column;
+    }
+
+    .news-card {
+        width: 100%;
+    }
+
+    .news-card img {
+        height: 13rem;
+    }
+
+    .knowledge {
+        width: 92%;
+    }
+
+    .knowledge-container {
+        flex-direction: column;
+    }
+
+    .editorial {
+        padding: 1.5rem;
+    }
+
+    .breaking {
+        padding: 1rem;
+    }
+}
