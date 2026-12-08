@@ -1,1 +1,8 @@
-
+PRACTICAL 04 
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links. 
+AIM-:
+MAIN OBJECTIVE: To create a course information webpage that presents academic details in a structured, attractive and understandable format. The practical focuses on selecting suitable HTML elements for grouped information, ordered procedures, tabular data and navigation. 
+IMPLEMENTATION: I will prepare an HTML document with a meaningful page title and a main heading describing the course. Unordered lists will display items for which sequence is not important, such as course features, facilities or learning resources. Ordered lists will present information that follows a particular sequence, such as admission steps or a learning process. 
+STRUCTURE AND PRESENTATION: Nested lists will organize related topics and subtopics beneath a main item. I will add a table to show structured information such as semester names, subjects, course codes, credits or duration. Table headings and rows will make the relationship between values clear. Hyperlinks will connect visitors to useful resources or official pages, while navigation links near the top will help them move to important sections. 
+TESTING AND LEARNING: I will open the page in a browser, check the alignment and readability, and test the links. Through this practical, I will learn that lists are suitable for grouped information, nested lists show hierarchy, tables help compare related data and hyperlinks connect pages. A well-organized information page makes important details easier to locate. 
+FUTURE SCOPE: The webpage can later include downloadable syllabi, responsive tables, course cards, filters and enquiry or registration forms. CSS can improve its visual presentation while keeping the content organized and accessible.
