@@ -1,1 +1,8 @@
-
+PRACTICAL 02 
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks. 
+AIM-:
+MAIN OBJECTIVE: To create a simple personal profile webpage using the standard structure and commonly used elements of HTML5. The page will present personal or sample profile information in a clear, readable and properly organized manner. 
+IMPLEMENTATION: I will create an HTML file and write the basic document structure using the DOCTYPE declaration, html, head and body elements. The head section will contain character encoding, viewport information and a suitable page title. In the body, I will use heading elements for the profile name and section titles, and paragraphs to introduce the profile, education, interests and skills. 
+CONTENT AND ELEMENTS: I will apply text-formatting elements such as strong, em and mark to emphasize selected information. HTML comments will be added where useful to explain parts of the source code. I will create a hyperlink with the anchor element and meaningful link text so that visitors can open a relevant website or profile page. 
+TESTING AND LEARNING: After saving the file with an .html extension, I will open it in a browser and check the content hierarchy, formatting and hyperlink. This practical will help me understand that HTML provides the structure and meaning of webpage content. Headings organize information, paragraphs present descriptions, formatting adds emphasis and hyperlinks connect documents. 
+FUTURE SCOPE: The profile can later be extended with images, lists, contact information, CSS styling, responsive layouts and accessible navigation. It can gradually become a personal portfolio that presents projects and skills in a professional and easy-to-browse format.
