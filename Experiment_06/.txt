@@ -1,1 +1,8 @@
-
+PRACTICAL 06 
+Create an HTML5 form for student information using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons. 
+AIM-:
+MAIN OBJECTIVE: To design an online student information or registration form that collects different kinds of information through suitable HTML5 form controls. The practical will demonstrate how a webpage can accept input and provide a clear interaction process for users. 
+IMPLEMENTATION: I will create a form element and add visible labels to identify each field. Text inputs will collect short details such as a student's name and contact information. A password input will be included for a password field. Radio buttons will allow one choice from a group, while checkboxes will allow more than one choice. 
+FORM CONTROLS: A dropdown list will be created with select and option elements for selecting a department or course. A textarea will collect longer information, such as an address or message. Submit and reset buttons will be added where appropriate. I will arrange the fields in logical groups and use suitable name and id attributes, connecting labels to their respective controls. 
+TESTING AND LEARNING: After saving the file, I will open it in a browser and test each control. This practical will help me understand that forms are an important part of interactive websites because they collect information from visitors. I will learn to choose controls according to the expected answer: short text, one selection, multiple selections or longer responses. 
+FUTURE SCOPE: The form can be improved with HTML validation, CSS styling, responsive design, server-side processing, database storage and a confirmation message after successful submission. These additions can turn a basic form into a more complete registration workflow.
