@@ -1,1 +1,9 @@
 
+PRACTICAL 07 
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes. 
+AIM-:
+MAIN OBJECTIVE: To improve a student registration form by applying HTML5 validation attributes so that users are guided to enter information in an acceptable format before submitting the form. 
+IMPLEMENTATION: I will begin with the registration form created earlier and review which fields need restrictions. The required attribute will be used for fields that must not remain empty. An email input type will provide a basic check for email formatting. The minlength and maxlength attributes will control permitted text length, while min and max will set suitable numerical or date-related limits.
+VALIDATION RULES: Where a field needs a particular character format, I will use the pattern attribute. I will select suitable input types, such as number and date, according to the information being collected. Clear labels and instructions will explain what the user is expected to enter. The restrictions will be chosen carefully so that valid entries are not unnecessarily rejected. 
+TESTING AND LEARNING: I will test the form by leaving required fields blank and entering values that do not meet the defined conditions. I will also test valid entries. The browser's built-in validation messages will help identify missing or incorrectly formatted information. This practical will demonstrate how client-side validation can improve data quality and reduce avoidable input errors. 
+FUTURE SCOPE: The form can later include custom feedback, accessible error messages and secure server-side validation. I will understand that browser-side validation improves the user experience but does not replace server-side checks when processing submitted information.
