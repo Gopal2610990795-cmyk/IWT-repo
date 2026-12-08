@@ -1,1 +1,8 @@
-
+PRACTICAL 01
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools. 
+AIM-:
+MAIN OBJECTIVE: To understand how a web browser communicates with a web server through the client–server architecture, and to observe the HTTP requests and responses that take place when a website is opened. 
+IMPLEMENTATION: I will open a website in a browser and launch Developer Tools, mainly the Network panel. After reloading the page, I will observe the resources requested by the browser, including HTML documents, CSS files, JavaScript files, images and fonts. I will select individual requests to inspect their URL, method, status code, headers, transferred size and loading time.
+WORKING PRINCIPLE: The browser acts as the client and sends a request for a resource. The server receives the request, processes it and returns a response. Methods such as GET and POST describe the requested operation, while status codes communicate the result. The Network panel makes this exchange visible and helps identify failed requests, redirects, slow resources and caching behaviour. 
+LEARNING OUTCOME: By completing this practical, I will understand that a webpage is generally assembled from multiple resources rather than delivered as one single item. I will gain confidence in reading request and response information and using browser tools to investigate website behaviour.
+FUTURE SCOPE: This knowledge can support future work in debugging web applications, understanding API communication, finding loading problems and improving page performance. I can further explore request payloads, response previews, timing breakdowns and browser caching to develop a stronger understanding of how websites operate.a
