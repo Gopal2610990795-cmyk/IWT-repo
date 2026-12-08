@@ -1,1 +1,9 @@
 
+PRACTICAL 08
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices. 
+AIM-: 
+MAIN OBJECTIVE: To prepare an online college course webpage by applying HTML metadata, semantic structure and basic search-engine-friendly practices. The page will present course information clearly while including useful details in the document head. 
+IMPLEMENTATION: I will create an HTML5 document and add a meaningful title in the head section so that the browser tab and search results can identify the topic. I will include meta tags for character encoding, viewport settings and a concise description of the course page. A favicon will be linked so that a small site icon can appear in the browser tab. 
+CONTENT STRUCTURE: In the body, I will use semantic elements such as header, navigation, main, section and footer. Course information will be arranged with a clear heading hierarchy, including a main heading and suitable subheadings for course overview, eligibility, subjects and contact details. Descriptive text and meaningful link labels will help visitors understand the page. 
+TESTING AND LEARNING: I will check the page title, metadata, favicon path and content structure in a browser. This practical will show that a webpage contains both visible content and information in the head section that supports browsers and other services. I will learn that useful content, logical headings, working links and a good user experience are important parts of basic SEO. 
+FUTURE SCOPE: The page can be improved with structured data, optimized images, faster loading, accessible navigation and
