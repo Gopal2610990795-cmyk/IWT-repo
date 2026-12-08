@@ -1,1 +1,8 @@
-
+PRACTICAL 03 
+Build a department webpage using semantic HTML5 elements such as header, nav, main, section, article, aside, and footer. 
+AIM-: 
+MAIN OBJECTIVE: To develop a department webpage using semantic HTML5 elements so that the content is divided into meaningful regions and can be understood easily by visitors, developers, browsers and assistive technologies. 
+IMPLEMENTATION: I will create an HTML document and plan the page into suitable areas. The header will display the department name, logo or introductory information. A nav element will contain links such as Home, About, Courses, Faculty and Contact. The main element will hold the central information, with section elements separating major topics. 
+CONTENT ORGANIZATION: I will use article elements for independent content such as department news, course descriptions or faculty profiles. An aside will contain related information, announcements or quick links, while the footer will present contact details and copyright information. Headings and paragraphs will be placed within these regions to make the page easy to scan. 
+TESTING AND LEARNING: I will open the page in a browser and verify that the sections appear in a logical order and that navigation links work. This practical will demonstrate the difference between semantic and non-semantic HTML. Semantic elements describe the purpose of content instead of acting only as generic containers, making the source code easier to read and maintain. 
+FUTURE SCOPE: The department page can be enhanced with responsive navigation, faculty cards, downloadable notices, a search facility and accessible interaction controls. CSS can improve its visual appearance without changing the meaningful HTML structure.
