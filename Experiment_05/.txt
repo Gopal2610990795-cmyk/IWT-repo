@@ -1,1 +1,8 @@
-
+PRACTICAL 05 
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes. 
+AIM-:
+MAIN OBJECTIVE: To create a college event webpage that communicates important event information through text and multimedia. The page will combine event details with suitable images, audio and video to make the information more engaging and useful. 
+IMPLEMENTATION: I will prepare an HTML5 page containing the event name, date, venue, schedule and a short description. The img element will display an event photograph or banner, with alternative text describing the image. I will add audio through the audio element and video through the video element, using suitable source files and file types. 
+MEDIA FEATURES: Where appropriate, I will use attributes such as controls, width, height, poster and preload to make media easier to use and present. I will organize the page with headings and sections for event details, highlights and media. I will keep media files in the correct project folder and verify that each source path in the HTML is accurate. 
+TESTING AND LEARNING: I will open the webpage in a browser and check that the image appears and that audio and video controls work. I will also consider file size and suitable media formats. This practical will help me understand how HTML5 supports multimedia without requiring separate browser plugins. I will learn the value of alternative text and usable media controls.
+FUTURE SCOPE: The page can be extended with a photo gallery, captions, registration form, event-location information and responsive media sizing. Images and media can also be compressed appropriately to help the webpage load more efficiently.
