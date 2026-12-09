@@ -1,0 +1,8 @@
+PRACTICAL 13 
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property. 
+AIM-: 
+MAIN OBJECTIVE: To design a product or service card layout and understand how the CSS box model controls the size and spacing of webpage elements. The practical will focus on creating consistent cards that present information in a clear visual arrangement. 
+IMPLEMENTATION: I will create an HTML page containing several cards. Each card may include a title, description, image or icon, price or service detail and an action button. CSS width and height properties will control card dimensions. Padding will create space between the content and border, while margins will create space between neighbouring cards. 
+BOX MODEL EXPERIMENT: I will apply borders to define card edges and background colours to distinguish the content areas. I will use the box-sizing property, especially border-box, to understand how declared width and height include padding and borders. I will compare this with the default content-box behaviour and observe how the total rendered size changes. 
+TESTING AND LEARNING: I will align the cards, adjust their dimensions and spacing, and check the layout in a browser. This practical will help me understand that an element's visible size is affected by its content, padding, border and margin. I will learn how box-sizing can prevent unexpected sizing problems and how reusable card styles improve consistency. 
+FUTURE SCOPE: The layout can be improved with Flexbox or CSS Grid, responsive breakpoints, hover effects and accessible buttons. The same approach can be reused for menus, service listings, course cards and dashboards.
