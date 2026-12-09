@@ -1,0 +1,8 @@
+PRACTICAL 14  
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing. 
+AIM-:
+MAIN OBJECTIVE: To create a responsive food menu or product catalogue using CSS Flexbox so that items are arranged neatly and adapt to different screen sizes. The practical will demonstrate how a parent container can control the layout of its child elements. 
+IMPLEMENTATION: I will create an HTML container and add individual item cards containing an image or icon, name, description and price or other relevant details. I will apply display flex to the parent container so that its child cards can be arranged using the Flexbox layout model. 
+FLEXBOX PROPERTIES: I will use justify-content to control spacing along the main axis and align-items to control alignment along the cross axis. The flex-direction property will select a row or column arrangement, while flex-wrap will allow items to move onto additional lines when the available width becomes smaller. I will also experiment with gap, flex-grow, flex-shrink and flex-basis to control spacing and item sizing. 
+TESTING AND LEARNING: I will change the browser window width and check whether the cards remain readable and aligned. Where needed, I will use media queries or flexible widths for smaller screens. This practical will help me understand how Flexbox simplifies one-dimensional layouts without relying on fixed positioning. 
+FUTURE SCOPE: The catalogue can later include category filters, search, sorting, cart buttons, optimized images and more detailed responsive styling for phones, tablets and desktop computers.
