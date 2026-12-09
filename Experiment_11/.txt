@@ -1,0 +1,8 @@
+PRACTICAL 11 
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling. 
+AIM:- 
+MAIN OBJECTIVE: To understand how CSS controls the appearance of an HTML webpage by applying inline, internal and external styles. This practical will introduce different ways of writing CSS and show how styling can be used to improve the presentation of page content. 
+IMPLEMENTATION: I will create an HTML page containing headings, paragraphs and other basic content. Inline CSS will be applied through the style attribute on selected elements. I will then add an internal stylesheet inside a style element in the head section. Finally, I will create a separate CSS file and connect it to the HTML document using a link element. 
+SELECTORS AND DESIGN: I will use element selectors to style common tags, class selectors to apply styles to groups of elements and ID selectors to target a particular element. I will experiment with text and background colours, font families, font sizes, font weights, alignment and spacing. Different CSS units, such as pixels, percentages and relative units, will help me observe how sizing changes. 
+TESTING AND LEARNING: I will refresh the browser after editing the files and verify that the styles are applied correctly. This practical will demonstrate the separation between HTML structure and CSS presentation. I will learn that inline styles suit limited individual cases, internal CSS can be convenient for a single page and external CSS supports reuse and maintenance across multiple pages. 
+FUTURE SCOPE: I can later use CSS variables, responsive units, media queries and reusable stylesheets to create consistent and adaptable websites.
