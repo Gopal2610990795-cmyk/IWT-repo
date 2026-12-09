@@ -1,0 +1,8 @@
+PRACTICAL 15 
+Create a responsive webpage using viewport units, relative units, breakpoints, and media queries for mobile phones, tablets, and desktops. 
+AIM-:
+MAIN OBJECTIVE: To develop a responsive webpage that adjusts its layout and content presentation according to the size of the device screen. The practical will demonstrate how flexible measurements and media queries help create a consistent experience on phones, tablets and desktop computers. 
+IMPLEMENTATION: I will create a basic HTML page with a header, navigation area, main content and one or more content cards. In CSS, I will use relative units such as percentages, em and rem to make sizes more flexible. I will also explore viewport units such as vw and vh for dimensions related to the visible browser area. 
+RESPONSIVE RULES: Instead of assigning every element a fixed pixel width, I will use flexible sizing so that content can adapt to the available space. CSS media queries will apply different styles at selected screen-width breakpoints. A wide desktop layout may display content in multiple columns, while a smaller mobile layout can stack content vertically and adjust navigation and spacing. 
+TESTING AND LEARNING: I will resize the browser window and use device emulation tools to inspect common screen sizes. I will check that text remains readable and horizontal scrolling is avoided. This practical will teach me that a webpage should not depend on one fixed screen size and that relative units, flexible containers, breakpoints and media queries work together. 
+FUTURE SCOPE: I can improve the page with a mobile-first approach, responsive images, CSS Grid, accessible navigation and real-device testing.
