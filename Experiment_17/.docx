@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Animation Studio</title>
+    <link rel="stylesheet" href="style-17.css">
+</head>
+<body>
+
+    <header>
+        <h1>Creative Animation Studio</h1>
+        <p>Explore the Magic of CSS Animations</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#animations">Animations</a>
+            <a href="#transform">Transforms</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Bring Your Website to Life!</h2>
+            <p>Discover how transforms, transitions and animations make websites more interactive, attractive and enjoyable. Create beautiful effects with simple CSS properties.</p>
+            <a href="#animations" class="main-btn">Explore More</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600" alt="Colorful digital gaming setup">
+        </div>
+    </section>
+
+    <section class="highlights">
+        <div>
+            <h2>3</h2>
+            <p>CSS Animation Techniques</p>
+        </div>
+        <div>
+            <h2>6+</h2>
+            <p>Interactive Examples</p>
+        </div>
+        <div>
+            <h2>100%</h2>
+            <p>Creative Possibilities</p>
+        </div>
+    </section>
+
+    <section class="animations" id="animations">
+        <h2 class="section-title">Explore CSS Effects</h2>
+        <p class="section-intro">CSS provides different ways to make webpage elements move and respond to users.</p>
+
+        <div class="card-container">
+            <div class="card">
+                <div class="icon">🔄</div>
+                <h3>CSS Transform</h3>
+                <p>Transforms change the position, size, angle and shape of an element using properties such as scale, rotate and translate.</p>
+                <button>Hover Me</button>
+            </div>
+
+            <div class="card">
+                <div class="icon">✨</div>
+                <h3>CSS Transition</h3>
+                <p>Transitions create smooth changes when an element is hovered, focused or otherwise changed.</p>
+                <button>Hover Me</button>
+            </div>
+
+            <div class="card">
+                <div class="icon">🚀</div>
+                <h3>Keyframe Animation</h3>
+                <p>Keyframes allow elements to move, change color, resize and animate automatically over time.</p>
+                <button>Hover Me</button>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎯</div>
+                <h3>Image Effects</h3>
+                <p>Images can zoom, rotate and change appearance when visitors move their mouse over them.</p>
+                <button>Hover Me</button>
+            </div>
+
+            <div class="card">
+                <div class="icon">💫</div>
+                <h3>Button Effects</h3>
+                <p>Interactive buttons can change their size, color and position to provide a better user experience.</p>
+                <button>Hover Me</button>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎨</div>
+                <h3>Creative Design</h3>
+                <p>Combining multiple CSS effects helps create modern, colorful and engaging website interfaces.</p>
+                <button>Hover Me</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="transform" id="transform">
+        <h2 class="section-title">Types of CSS Transformations</h2>
+        <p class="section-intro">CSS transforms modify elements without changing the normal document flow.</p>
+
+        <div class="transform-container">
+            <div class="transform-box">
+                <div class="shape translate">↗</div>
+                <h3>Translate</h3>
+                <p>Moves an element horizontally or vertically from its original position.</p>
+            </div>
+
+            <div class="transform-box">
+                <div class="shape rotate">↻</div>
+                <h3>Rotate</h3>
+                <p>Rotates an element clockwise or anticlockwise by a specified angle.</p>
+            </div>
+
+            <div class="transform-box">
+                <div class="shape scale">+</div>
+                <h3>Scale</h3>
+                <p>Increases or decreases the size of an element.</p>
+            </div>
+
+            <div class="transform-box">
+                <div class="shape skew">◆</div>
+                <h3>Skew</h3>
+                <p>Tilts an element along its horizontal or vertical axis.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <h2 class="section-title">How CSS Animation Works</h2>
+        <div class="steps">
+            <div class="step">
+                <span>01</span>
+                <h3>Choose an Element</h3>
+                <p>Select an image, button, heading or card that you want to animate.</p>
+            </div>
+
+            <div class="step">
+                <span>02</span>
+                <h3>Define the Effect</h3>
+                <p>Choose properties such as scale, rotate, translate, color or opacity.</p>
+            </div>
+
+            <div class="step">
+                <span>03</span>
+                <h3>Set the Timing</h3>
+                <p>Use transition duration or animation duration to control the speed.</p>
+            </div>
+
+            <div class="step">
+                <span>04</span>
+                <h3>Enjoy the Result</h3>
+                <p>Watch your webpage elements move smoothly and create interactive effects.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <h2 class="section-title">Creative Image Gallery</h2>
+        <p class="gallery-text">Move your mouse over the images to explore zoom and hover effects.</p>
+
+        <div class="gallery-container">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Beautiful mountain landscape">
+                <h3>Nature</h3>
+                <p>Explore beautiful natural landscapes.</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=600" alt="Colorful night sky">
+                <h3>Night Sky</h3>
+                <p>Discover the beauty of the universe.</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=600" alt="Green forest">
+                <h3>Forest</h3>
+                <p>Experience peaceful green surroundings.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="uses">
+        <h2 class="section-title">Where Are CSS Animations Used?</h2>
+        <div class="uses-container">
+            <div class="use-card">
+                <h3>🛒 Online Shopping</h3>
+                <p>Product images zoom in and buttons change color when users interact with them.</p>
+            </div>
+
+            <div class="use-card">
+                <h3>🎮 Gaming Websites</h3>
+                <p>Animated objects, moving characters and visual effects make gaming websites engaging.</p>
+            </div>
+
+            <div class="use-card">
+                <h3>📱 Mobile Applications</h3>
+                <p>Smooth transitions help users navigate between different screens and menus.</p>
+            </div>
+
+            <div class="use-card">
+                <h3>🌐 Business Websites</h3>
+                <p>Animated banners and interactive cards make websites more attractive to visitors.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <h2 class="section-title">Why Use CSS Animations?</h2>
+        <div class="feature-container">
+            <div class="feature">🎨 Attractive Design</div>
+            <div class="feature">⚡ Smooth Interaction</div>
+            <div class="feature">📱 Better User Experience</div>
+            <div class="feature">💡 Creative Effects</div>
+            <div class="feature">🖼️ Beautiful Image Effects</div>
+            <div class="feature">🚀 Modern Websites</div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Keep Exploring!</h2>
+        <p>Use CSS transforms, transitions and keyframe animations to make your next website more creative and interactive.</p>
+        <button class="contact-btn">Get Started</button>
+    </section>
+
+    <footer>
+        <h3>Creative Animation Studio</h3>
+        <p>Learning Web Design Through Creativity</p>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#animations">Animations</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <p class="copyright">© 2026 Creative Animation Studio | Designed with HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
