@@ -1,0 +1,8 @@
+PRACTICAL 19 
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+AIM-:
+MAIN OBJECTIVE: To develop a student portal interface using common Bootstrap components and responsive layout features. The practical will combine navigation, content cards, forms and buttons into a consistent interface for presenting student-related information. 
+IMPLEMENTATION: I will create an HTML document and link the Bootstrap stylesheet. A Bootstrap navbar will contain the portal name and navigation links to sections such as Home, Courses, Notices and Contact. Responsive navbar classes will allow the navigation to collapse into a menu on smaller screens. 
+COMPONENTS AND LAYOUT: I will create a grid layout to organize portal content into rows and columns. Cards will display information such as course details, announcements or student resources. Buttons will provide actions such as viewing details or opening a section. A form with suitable labels and controls will collect student information or allow a visitor to submit a query. 
+TESTING AND LEARNING: I will apply Bootstrap classes for consistent spacing, alignment, colours and responsive sizing. I will test the page at different browser widths and check that the navbar, cards, buttons and form remain usable. This practical will show how Bootstrap components can work together to create a consistent interface. 
+FUTURE SCOPE: The portal can be expanded with a login screen, student dashboard, timetable and attendance section. Custom CSS and accessibility checks can further improve the design, while database-backed features can be considered in a later stage.
