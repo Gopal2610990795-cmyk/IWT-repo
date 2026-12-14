@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="College mini project using HTML, CSS and Bootstrap">
+
+    <title>College Mini Project Website</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f4f8;
+            color: #333;
+        }
+
+        header {
+            background-color: #304b70;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        .navbar {
+            background-color: #45658c;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: white !important;
+        }
+
+        .nav-link:hover {
+            color: #ffd166 !important;
+        }
+
+        .welcome {
+            background-color: #dce8f5;
+            padding: 35px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .welcome h2 {
+            color: #304b70;
+            margin-bottom: 15px;
+        }
+
+        .welcome p {
+            line-height: 1.7;
+        }
+
+        .section-title {
+            color: #304b70;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .custom-card {
+            background-color: white;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #cccccc;
+            height: 100%;
+            transition: transform 0.3s;
+        }
+
+        .custom-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .custom-card img {
+            height: 170px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .custom-card h4 {
+            color: #304b70;
+        }
+
+        .custom-btn {
+            background-color: #45658c;
+            color: white;
+        }
+
+        .custom-btn:hover {
+            background-color: #263b5e;
+            color: white;
+        }
+
+        .about {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #cccccc;
+            line-height: 1.8;
+        }
+
+        .about h2 {
+            color: #304b70;
+            margin-bottom: 15px;
+        }
+
+        .project-info {
+            background-color: #dce8f5;
+            padding: 25px;
+            border-radius: 10px;
+            line-height: 1.8;
+        }
+
+        .contact {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #cccccc;
+        }
+
+        a:focus,
+        button:focus,
+        input:focus,
+        textarea:focus {
+            outline: 3px solid #e09f3e;
+            outline-offset: 3px;
+        }
+
+        footer {
+            background-color: #304b70;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .welcome {
+                padding: 25px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            .welcome {
+                padding: 20px;
+            }
+
+            .custom-card img {
+                height: 190px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College Website</h1>
+        <p class="mb-0">Learning Today, Leading Tomorrow</p>
+        <p class="mb-0">HTML5, CSS3 and Bootstrap Mini Project</p>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#home">
+                ABC College
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Courses</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#events">Events</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <section class="container my-4" id="home">
+
+        <div class="welcome">
+
+            <h2>Welcome to ABC College</h2>
+
+            <p>
+                Welcome to our college website. Our aim is to provide
+                quality education and help students develop technical,
+                creative and practical skills. Explore our courses,
+                college events and student activities.
+            </p>
+
+            <a href="#courses" class="btn custom-btn mt-2">
+                Explore Courses
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="container my-5" id="courses">
+
+        <h2 class="section-title">Our Courses</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4 col-sm-6">
+
+                <div class="card custom-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=70"
+                        alt="Computer science students working"
+                        loading="lazy">
+
+                    <div class="card-body text-center">
+
+                        <h4>Computer Science</h4>
+
+                        <p>
+                            Learn programming, computer systems,
+                            web development and modern technologies.
+                        </p>
+
+                        <a href="#contact" class="btn custom-btn">
+                            Know More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+
+                <div class="card custom-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=70"
+                        alt="Engineering laboratory"
+                        loading="lazy">
+
+                    <div class="card-body text-center">
+
+                        <h4>Mechanical Engineering</h4>
+
+                        <p>
+                            Study machines, manufacturing methods
+                            and basic engineering concepts.
+                        </p>
+
+                        <a href="#contact" class="btn custom-btn">
+                            Know More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+
+                <div class="card custom-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&q=70"
+                        alt="Computer and web development workspace"
+                        loading="lazy">
+
+                    <div class="card-body text-center">
+
+                        <h4>Information Technology</h4>
+
+                        <p>
+                            Understand internet technologies,
+                            databases and website development.
+                        </p>
+
+                        <a href="#contact" class="btn custom-btn">
+                            Know More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="container my-5" id="events">
+
+        <h2 class="section-title">College Activities</h2>
+
+        <div class="row g-3">
+
+            <div class="col-md-4">
+
+                <div class="project-info h-100">
+
+                    <h4>Technical Fest</h4>
+
+                    <p>
+                        Students participate in coding competitions,
+                        technical quizzes and project exhibitions.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="project-info h-100">
+
+                    <h4>Annual Function</h4>
+
+                    <p>
+                        Cultural programs, music, dance and
+                        different student performances.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="project-info h-100">
+
+                    <h4>Sports Activities</h4>
+
+                    <p>
+                        Students participate in sports competitions
+                        and indoor and outdoor games.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="container my-5" id="about">
+
+        <div class="about">
+
+            <h2>About Our College</h2>
+
+            <p>
+                ABC College is an educational institution that focuses
+                on providing students with a good learning environment.
+                Our college encourages students to gain knowledge,
+                develop new ideas and improve their practical skills.
+            </p>
+
+            <p>
+                We believe that education is not limited to classroom
+                learning. Students also take part in technical activities,
+                sports, seminars and cultural programs to improve
+                their confidence and communication skills.
+            </p>
+
+            <h4>Our Facilities</h4>
+
+            <ul>
+                <li>Computer and science laboratories</li>
+                <li>Library and reading rooms</li>
+                <li>Experienced teaching staff</li>
+                <li>Sports and cultural activities</li>
+                <li>Internet and computer facilities</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <section class="container my-5">
+
+        <h2 class="section-title">About This Mini Project</h2>
+
+        <div class="project-info">
+
+            <p>
+                This mini project is developed using HTML5, CSS3
+                and Bootstrap. It demonstrates the creation of a
+                simple responsive college website.
+            </p>
+
+            <ul>
+                <li>HTML5 is used to create webpage structure.</li>
+                <li>CSS3 is used for colors, spacing and styling.</li>
+                <li>Bootstrap is used for navbar, cards and grid layout.</li>
+                <li>Media queries are used for responsive design.</li>
+                <li>Images use lazy loading to improve performance.</li>
+                <li>Navigation links are checked and connected to sections.</li>
+                <li>Semantic HTML and focus styles improve accessibility.</li>
+                <li>The website can be hosted using GitHub Pages.</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <section class="container my-5" id="contact">
+
+        <h2 class="section-title">Contact Us</h2>
+
+        <div class="contact">
+
+            <form onsubmit="alert('Thank you! Your message has been submitted.'); return false;">
+
+                <div class="mb-3">
+
+                    <label for="studentName" class="form-label">
+                        Student Name
+                    </label>
+
+                    <input type="text" id="studentName"
+                        class="form-control"
+                        placeholder="Enter your name" required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label for="email" class="form-label">
+                        Email Address
+                    </label>
+
+                    <input type="email" id="email"
+                        class="form-control"
+                        placeholder="Enter your email" required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label for="message" class="form-label">
+                        Your Message
+                    </label>
+
+                    <textarea id="message" class="form-control"
+                        rows="4" placeholder="Write your message"
+                        required></textarea>
+
+                </div>
+
+                <button type="submit" class="btn custom-btn">
+                    Submit
+                </button>
+
+                <button type="reset" class="btn btn-secondary">
+                    Reset
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <h5>ABC College Website</h5>
+
+        <p class="mb-1">
+            Mini Project using HTML5, CSS3 and Bootstrap
+        </p>
+
+        <p class="mb-0">
+            Created by Gopal Verma
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
