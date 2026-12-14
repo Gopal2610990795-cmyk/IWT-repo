@@ -1,0 +1,71 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8ff;
+}
+
+.welcome {
+    background-color: #dcecff;
+    color: #174a85;
+}
+
+.welcome h1 {
+    font-weight: bold;
+}
+
+.dashboard-card {
+    border-radius: 12px;
+    min-height: 150px;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 3px 10px #00000020;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.courses {
+    background-color: #fff4e6;
+}
+
+.registration {
+    background-color: #e8e1ff;
+}
+
+.form-box {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000020;
+}
+
+.announcements {
+    background-color: #e2f8ed;
+}
+
+.announcement {
+    background-color: white;
+    border-radius: 10px;
+    height: 100%;
+}
+
+.contact {
+    background-color: #ffe5d9;
+}
+
+footer {
+    background-color: #29234a;
+}
+
+@media (max-width: 576px) {
+    .welcome h1 {
+        font-size: 30px;
+    }
+
+    .dashboard-card {
+        min-height: 130px;
+    }
+}
