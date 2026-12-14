@@ -1,0 +1,8 @@
+PRACTICAL 21 
+Test a responsive college event webpage across browsers and screen sizes, identify compatibility issues, and optimize images, CSS, and media resources. 
+AIM-:
+MAIN OBJECTIVE: To test a responsive college event webpage across browsers and screen sizes, identify compatibility or performance problems, and improve the resources used by the page. The practical emphasizes that a website should be tested after development, not only viewed once on a single device. 
+IMPLEMENTATION: I will open the webpage in available browsers and check its main features, including navigation, images, text, forms and multimedia. I will resize the browser window and use device emulation to inspect the layout at mobile, tablet and desktop widths. I will look for overlapping content, unreadable text, broken navigation, oversized images and controls that are difficult to use. 
+OPTIMIZATION: I will review the images, CSS files and media resources. Large images can increase loading time, so I will consider resizing them to suitable dimensions and using efficient formats. I will check that CSS files are linked correctly and remove unnecessary or repeated rules where possible. Media files will be checked for suitable formats and correct resource paths. 
+TESTING AND LEARNING: After making improvements, I will repeat browser and screen-size tests to confirm that the page still works correctly. This practical will help me understand layout consistency, browser behaviour, resource loading and responsive usability. Performance improvements can make a website more convenient, especially on slower connections or mobile devices. 
+FUTURE SCOPE: I can use automated testing, accessibility checks, performance audits and real-device testing to maintain a reliable event website.
