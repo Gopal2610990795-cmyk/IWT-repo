@@ -1,0 +1,8 @@
+PRACTICAL 20 
+Identify and correct HTML and CSS errors in a college website using Browser Developer Tools, then validate the corrected code. 
+AIM-:
+MAIN OBJECTIVE: To identify and correct common HTML and CSS errors in a college website by using browser inspection tools and code validation. The practical will develop a systematic approach to finding the cause of a visible webpage problem and checking that the correction works. 
+IMPLEMENTATION: I will open the given or prepared webpage in a browser and inspect its visible behaviour. I will look for issues such as incorrectly aligned elements, missing content, broken links, unexpected spacing and styles that are not being applied. Developer Tools will help connect the visible page to its underlying source code.
+DEBUGGING PROCESS: I will use the Elements panel to inspect the page structure and the Styles panel to examine active, overridden or invalid CSS rules. The Console and Network panels can help reveal script errors and missing resources. I will correct problems in the project files, such as an incorrect file path, improperly nested elements, an invalid selector or an incorrect property name or value. 
+TESTING AND LEARNING: After each correction, I will refresh the page and repeat the checks. I will also use HTML and CSS validation tools to identify syntax and standards-related issues. This practical will teach me to debug systematically instead of making random changes, and to use validation to find problems that may not be immediately visible.
+FUTURE SCOPE: These skills can help maintain larger websites, investigate browser-specific problems, improve code quality and test changes before deployment.
