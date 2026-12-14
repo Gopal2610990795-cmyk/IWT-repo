@@ -1,0 +1,8 @@
+PRACTICAL 18
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes. 
+AIM-:
+MAIN OBJECTIVE: To build a webpage layout using the Bootstrap framework, with particular focus on its responsive grid system and utility classes. The practical will introduce a reusable approach to arranging content and applying common styles efficiently. 
+IMPLEMENTATION: I will include the Bootstrap CSS file in the HTML document through an official CDN link or a locally available stylesheet. A container will hold the page content, and rows and columns will divide the available space into a structured layout. Bootstrap's grid uses a twelve-column system, so I will select suitable column classes for the content. 
+GRID AND UTILITIES: I will use responsive column classes so that items can appear side by side on larger screens and stack on smaller devices. Utility classes will control common design properties such as spacing, text alignment, colours, display behaviour, borders and sizing. These predefined classes will allow many visual adjustments directly in HTML without creating a separate CSS rule for every small change. 
+TESTING AND LEARNING: I will open the page in a browser and resize the window to observe how the grid responds at different breakpoints. This practical will help me understand how containers, rows and columns work together and how responsive classes support different devices. I will also learn how a CSS framework can speed up development through reusable rules.
+FUTURE SCOPE: I can combine the grid with Bootstrap components such as cards, navbars, buttons and forms to create larger interfaces. Custom CSS can be added where the framework's default design needs adjustment.
