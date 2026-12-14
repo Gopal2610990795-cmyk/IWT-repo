@@ -1,0 +1,8 @@
+PRACTICAL 16 
+Develop a webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML. 
+AIM-:
+MAIN OBJECTIVE: To understand and apply CSS pseudo-classes and pseudo-elements to add interactive states and supplementary visual content to a webpage. This practical will show how CSS can respond to an element's state or style a part of an element without adding unnecessary HTML markup. 
+IMPLEMENTATION: I will create an HTML page with interface elements such as navigation links, buttons, cards, headings and form controls. I will use pseudo-classes such as :hover to change an element's appearance when the pointer moves over it, and :focus to show which control is selected. I will also explore :first-child or :nth-child to target elements according to their position in a group. 
+PSEUDO-ELEMENTS: I will use ::before and ::after to insert decorative or supplementary content around selected elements. For example, a small visual marker can appear before a heading or a decorative line can appear after it by using the content property and suitable CSS styling. I will ensure that generated content does not interfere with meaning or usability. 
+TESTING AND LEARNING: I will test hover and focus states in a browser and verify that the styles appear as expected. This practical will help me understand that pseudo-classes select elements in a particular state or position, whereas pseudo-elements style or generate a part of an element. 
+FUTURE SCOPE: These techniques can improve menus, buttons, form feedback, badges and card designs while keeping HTML simpler. I will also consider keyboard focus and usability when applying interactive styles.
