@@ -1,0 +1,8 @@
+PRACTICAL 23 
+Perform maintenance of the deployed website by updating content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behaviour.
+AIM-:
+MAIN OBJECTIVE: To maintain an already deployed website by updating its content and checking that its links, code quality, accessibility and responsive behaviour remain reliable. The practical will demonstrate that website development continues after the initial publication. 
+IMPLEMENTATION: I will open the live website and review its pages to identify information that needs correction or updating. I will edit the relevant HTML files to update text, headings, notices or other content while keeping the structure consistent. I will then check navigation links and hyperlinks to confirm that they open the intended pages. 
+MAINTENANCE CHECKS: Broken or outdated links will be corrected by updating their destinations or removing references that are no longer needed. I will validate HTML and CSS after editing to identify syntax errors and invalid markup or styling. I will review image alternative text, form labels, heading order, keyboard navigation and visible focus states. 
+TESTING AND LEARNING: I will open the site at different screen widths and check that content does not overlap or require unnecessary horizontal scrolling. After testing locally, I will upload the corrected files to the repository and confirm that the deployed version reflects the changes. This practical will teach me to make controlled updates and verify the results. 
+FUTURE SCOPE: A maintenance checklist, version-control history, automated link checking, performance audits and scheduled content reviews can make future website maintenance more efficient and reliable
