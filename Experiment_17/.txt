@@ -1,0 +1,8 @@
+PRACTICAL 17 
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements. 
+AIM-: 
+MAIN OBJECTIVE: To make a webpage more interactive and visually engaging by applying CSS transforms, transitions and keyframe animations. The practical will demonstrate how motion and visual changes can be created with CSS for common interface elements. 
+IMPLEMENTATION: I will create an HTML page containing images, buttons and cards. Transform properties will be used to change how elements appear, for example by scaling, rotating, translating or slightly skewing them. I will apply transitions to selected properties so that changes happen smoothly when an element enters a hover or focus state.
+ANIMATION DESIGN: I will create a keyframes animation using the @keyframes rule. The animation will define starting and ending styles, then be applied to an element with suitable duration, timing and iteration settings. Possible effects include a button changing appearance, a card moving slightly or a visual element following a simple sequence. 
+TESTING AND LEARNING: I will test the webpage in a browser and adjust the effects so that they support the interface rather than distract from the content. This practical will help me distinguish the three concepts: transforms change an element's visual position or shape, transitions animate changes between states, and keyframes define a sequence of animation steps. 
+FUTURE SCOPE: These techniques can be used for menus, loading indicators, image galleries and interactive cards. I will keep movement controlled, consider users who prefer reduced motion and pay attention to performance and accessibility.
