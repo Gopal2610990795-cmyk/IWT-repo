@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Student Portal</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#dashboard">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#register">Registration</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="welcome py-5" id="home">
+        <div class="container text-center">
+            <h1>Welcome to Student Portal</h1>
+            <p class="lead">Your one-stop destination for academic information and student activities.</p>
+            <a href="#dashboard" class="btn btn-warning btn-lg mt-2">View Dashboard</a>
+        </div>
+    </section>
+
+    <section class="container py-5" id="dashboard">
+        <h2 class="text-center mb-4">Student Dashboard</h2>
+
+        <div class="row g-4">
+            <div class="col-md-3 col-sm-6">
+                <div class="dashboard-card bg-primary text-white p-4 text-center">
+                    <h2>06</h2>
+                    <h5>Total Subjects</h5>
+                    <p class="mb-0">Current semester</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="dashboard-card bg-success text-white p-4 text-center">
+                    <h2>85%</h2>
+                    <h5>Attendance</h5>
+                    <p class="mb-0">Overall attendance</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="dashboard-card bg-warning text-dark p-4 text-center">
+                    <h2>04</h2>
+                    <h5>Assignments</h5>
+                    <p class="mb-0">Pending tasks</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="dashboard-card bg-danger text-white p-4 text-center">
+                    <h2>02</h2>
+                    <h5>Upcoming Exams</h5>
+                    <p class="mb-0">Check exam schedule</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="courses py-5" id="courses">
+        <div class="container">
+            <h2 class="text-center mb-4">My Courses</h2>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title text-primary">C Programming</h4>
+                            <p class="card-text">Learn programming basics, loops, functions, arrays and pointers using C language.</p>
+                            <button class="btn btn-primary">View Course</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title text-success">Mathematics</h4>
+                            <p class="card-text">Study algebra, matrices, calculus and other important mathematical concepts.</p>
+                            <button class="btn btn-success">View Course</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title text-danger">Web Development</h4>
+                            <p class="card-text">Explore HTML, CSS, Bootstrap and the basics of creating responsive websites.</p>
+                            <button class="btn btn-danger">View Course</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title text-info">Digital Electronics</h4>
+                            <p class="card-text">Understand logic gates, number systems, Boolean algebra and digital circuits.</p>
+                            <button class="btn btn-info text-white">View Course</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title text-warning">Computer Fundamentals</h4>
+                            <p class="card-text">Learn about computer hardware, software, operating systems and networks.</p>
+                            <button class="btn btn-warning">View Course</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title text-secondary">Communication Skills</h4>
+                            <p class="card-text">Improve writing, speaking, presentation and communication abilities.</p>
+                            <button class="btn btn-secondary">View Course</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="registration py-5" id="register">
+        <div class="container">
+            <h2 class="text-center mb-4">Student Registration Form</h2>
+
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="form-box p-4">
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control" placeholder="Enter your name" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control" placeholder="Enter your email" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Roll Number</label>
+                                <input type="text" class="form-control" placeholder="Enter your roll number">
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Select Department</label>
+                                <select class="form-select">
+                                    <option selected disabled>Choose Department</option>
+                                    <option>Computer Science</option>
+                                    <option>Information Technology</option>
+                                    <option>Mechanical Engineering</option>
+                                    <option>Electrical Engineering</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Gender</label><br>
+                                <input type="radio" name="gender" class="form-check-input">
+                                <label class="form-check-label me-3">Male</label>
+
+                                <input type="radio" name="gender" class="form-check-input">
+                                <label class="form-check-label me-3">Female</label>
+
+                                <input type="radio" name="gender" class="form-check-input">
+                                <label class="form-check-label">Other</label>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Address</label>
+                                <textarea class="form-control" rows="3" placeholder="Enter your address"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Submit Registration</button>
+                            <button type="reset" class="btn btn-secondary">Reset</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="announcements py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Latest Announcements</h2>
+
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="announcement p-3">
+                        <h5 class="text-primary">Exam Schedule</h5>
+                        <p>Students should check the examination timetable and prepare accordingly.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="announcement p-3">
+                        <h5 class="text-success">Assignment Submission</h5>
+                        <p>Complete and submit all pending assignments before the deadline.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="announcement p-3">
+                        <h5 class="text-danger">College Events</h5>
+                        <p>Students can participate in upcoming technical and cultural activities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact py-5 text-center" id="contact">
+        <div class="container">
+            <h2>Need Help?</h2>
+            <p>Contact the student support department for assistance with courses, registration or academic information.</p>
+            <a href="mailto:support@studentportal.com" class="btn btn-dark">Contact Support</a>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center p-4">
+        <h5>Student Portal</h5>
+        <p class="mb-1">Learn • Grow • Achieve</p>
+        <p class="mb-1">© 2026 Student Portal. All Rights Reserved.</p>
+        <p class="text-warning mb-0">Created by Gopal Verma</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
