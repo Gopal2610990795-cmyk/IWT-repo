@@ -1,0 +1,8 @@
+PRACTICAL 22 
+Deploy a tested and optimized static website on GitHub Pages by creating and configuring a repository and uploading the required website files. 
+AIM-:
+MAIN OBJECTIVE: To publish a tested static website on GitHub Pages so that it can be accessed through a public web address. The practical will introduce the basic workflow of organizing website files, storing them in a GitHub repository and configuring a hosting service. 
+IMPLEMENTATION: I will organize the website files, including the main HTML document, CSS stylesheets, images and other required static resources. I will check that the home page uses the expected filename and that all file paths are correct. I will sign in to GitHub and create a new repository for the website. 
+REPOSITORY AND DEPLOYMENT: I will upload the project files or add them using Git commands, then commit the changes. In the repository settings, I will open the Pages section, select the appropriate deployment source and branch, and save the configuration. After GitHub Pages processes the repository, it will provide a website address. 
+TESTING AND LEARNING: I will open the published address in a browser and check that the page loads and that images, stylesheets and navigation links work. If a resource is missing, I will review the file path and repository structure before updating the files. This practical will help me understand repositories, commits and static website hosting. 
+FUTURE SCOPE: The website can be improved with a custom domain, professional README, regular commits, issue tracking and automated deployment workflows. Publishing projects also provides a useful way to share college work and build a web development portfolio.
