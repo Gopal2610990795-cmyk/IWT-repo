@@ -1,0 +1,424 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f7f8;
+    color: #34495e;
+}
+
+header {
+    background-color: #176b87;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin: 0;
+}
+
+header p {
+    font-size: 1rem;
+}
+
+nav {
+    background-color: #064663;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+nav a:active {
+    color: #f4a261;
+}
+
+.welcome {
+    background-color: #d9f0ed;
+    text-align: center;
+    padding: 55px 15px;
+}
+
+.welcome h2 {
+    color: #176b87;
+    font-size: 2rem;
+}
+
+.welcome p {
+    line-height: 1.6;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #f4a261;
+    color: white;
+    padding: 12px 22px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.main-button:hover {
+    background-color: #e76f51;
+}
+
+.highlights {
+    background-color: #176b87;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+    text-align: center;
+}
+
+.highlights h2 {
+    color: #ffd166;
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.highlights p {
+    margin-top: 5px;
+}
+
+.courses {
+    padding: 35px 5%;
+    text-align: center;
+}
+
+.courses h2,
+.about h2,
+.resources h2,
+.careers h2,
+.faq h2 {
+    color: #176b87;
+    text-align: center;
+}
+
+.subtitle {
+    margin-bottom: 30px;
+}
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.course-card {
+    background-color: white;
+    width: 280px;
+    flex: 1 1 250px;
+    max-width: 320px;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    border: 1px solid #cbdde2;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.course-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.course-card h3 {
+    color: #176b87;
+}
+
+.course-card p {
+    padding: 0 15px;
+    line-height: 1.5;
+}
+
+.course-card a {
+    display: inline-block;
+    background-color: #176b87;
+    color: white;
+    text-decoration: none;
+    padding: 9px 18px;
+    border-radius: 5px;
+}
+
+.course-card a:hover {
+    background-color: #e76f51;
+}
+
+.resources {
+    background-color: #d9f0ed;
+    padding: 35px 5%;
+    text-align: center;
+}
+
+.resource-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.resource-card {
+    background-color: white;
+    padding: 20px;
+    flex: 1 1 220px;
+    border-radius: 8px;
+    border-bottom: 4px solid #f4a261;
+}
+
+.resource-card h3 {
+    color: #176b87;
+}
+
+.resource-card p {
+    line-height: 1.6;
+}
+
+.careers {
+    padding: 35px 5%;
+}
+
+.career-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.career-card {
+    background-color: white;
+    padding: 20px;
+    flex: 1 1 220px;
+    border-radius: 8px;
+    border-left: 5px solid #2a9d8f;
+}
+
+.career-card h3 {
+    color: #2a9d8f;
+}
+
+.career-card p {
+    line-height: 1.6;
+}
+
+.about {
+    background-color: #e1f2e9;
+    padding: 35px 5%;
+    text-align: center;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.feature {
+    background-color: white;
+    padding: 20px;
+    flex: 1 1 220px;
+    border-radius: 8px;
+}
+
+.feature h3 {
+    color: #2a9d8f;
+}
+
+.study-tips {
+    background-color: #fff2d8;
+    padding: 35px 7%;
+}
+
+.study-tips h2 {
+    color: #176b87;
+}
+
+.study-tips li {
+    line-height: 2;
+}
+
+.faq {
+    padding: 35px 7%;
+}
+
+.faq-card {
+    background-color: white;
+    padding: 15px 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    border-left: 5px solid #f4a261;
+}
+
+.faq-card h3 {
+    color: #176b87;
+}
+
+.faq-card p {
+    line-height: 1.6;
+}
+
+.contact {
+    background-color: #d9f0ed;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.contact h2 {
+    color: #176b87;
+}
+
+.contact a {
+    display: inline-block;
+    background-color: #f4a261;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    background-color: #e76f51;
+}
+
+footer {
+    background-color: #064663;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Pseudo-elements */
+
+.welcome h2::before {
+    content: "★ ";
+    color: #f4a261;
+}
+
+.welcome h2::after {
+    content: " ★";
+    color: #f4a261;
+}
+
+.courses h2::after,
+.resources h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background-color: #f4a261;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+.course-card h3::before {
+    content: "📘 ";
+}
+
+.feature h3::before {
+    content: "✓ ";
+    color: #2a9d8f;
+}
+
+.resource-card h3::before {
+    content: "➜ ";
+    color: #f4a261;
+}
+
+.contact h2::after {
+    content: " ✨";
+}
+
+/* Pseudo-classes */
+
+.course-card:first-child {
+    border-top: 5px solid #f4a261;
+}
+
+.course-card:last-child {
+    border-top: 5px solid #2a9d8f;
+}
+
+.course-card:nth-child(2) {
+    border-top: 5px solid #4d9de0;
+}
+
+nav a:first-child {
+    color: #ffd166;
+}
+
+nav a:last-child:hover {
+    color: #f4a261;
+}
+
+.faq-card:nth-child(even) {
+    background-color: #eaf5f6;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    .welcome {
+        padding: 35px 15px;
+    }
+
+    .welcome h2 {
+        font-size: 1.5rem;
+    }
+
+    .highlights {
+        gap: 15px;
+    }
+
+    .course-container,
+    .features,
+    .resource-container,
+    .career-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-card,
+    .feature,
+    .resource-card,
+    .career-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .study-tips,
+    .faq {
+        padding: 25px 5%;
+    }
+}
