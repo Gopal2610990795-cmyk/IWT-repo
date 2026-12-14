@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC College Website</title>
+    <link rel="stylesheet" href="style-20.css">
+</head>
+<body>
+
+    <header>
+        <h1>ABC College</h1>
+        <p>Learn Today, Lead Tomorrow</p>
+        <p>Knowledge | Innovation | Excellence</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#admission">Admissions</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <h2>Welcome to ABC College</h2>
+        <p>Your journey towards knowledge, success and a bright future starts here.</p>
+        <p>We provide quality education, practical learning and opportunities for personal growth.</p>
+        <a href="#courses" class="btn">Explore Courses</a>
+        <a href="#admission" class="btn">Apply Now</a>
+    </section>
+
+    <section class="stats">
+        <div>
+            <h2>2500+</h2>
+            <p>Students</p>
+        </div>
+        <div>
+            <h2>100+</h2>
+            <p>Faculty Members</p>
+        </div>
+        <div>
+            <h2>20+</h2>
+            <p>Courses</p>
+        </div>
+        <div>
+            <h2>15+</h2>
+            <p>Years of Excellence</p>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Our College</h2>
+        <p>
+            ABC College is committed to providing quality education and creating
+            a positive learning environment. We encourage students to develop
+            technical knowledge, creativity, communication skills and confidence.
+        </p>
+        <p>
+            Our college focuses on academic excellence, practical experience,
+            teamwork and overall personality development. We prepare students
+            to face real-world challenges and build successful careers.
+        </p>
+    </section>
+
+    <section class="section principal">
+        <h2>Principal's Message</h2>
+        <p>
+            Education is not only about gaining knowledge but also about
+            developing good values, discipline and responsibility.
+            At ABC College, we encourage every student to explore their
+            talents, work hard and achieve their goals.
+        </p>
+        <h3>Principal, ABC College</h3>
+    </section>
+
+    <section id="courses" class="section">
+        <h2>Our Academic Programs</h2>
+        <p>Choose from a variety of programs designed to develop knowledge and professional skills.</p>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Computer Science</h3>
+                <p>Learn programming, software development, databases and modern technology.</p>
+            </div>
+
+            <div class="card">
+                <h3>Mechanical Engineering</h3>
+                <p>Understand machines, product design, manufacturing and engineering systems.</p>
+            </div>
+
+            <div class="card">
+                <h3>Electrical Engineering</h3>
+                <p>Study electrical circuits, power systems and modern electrical technology.</p>
+            </div>
+
+            <div class="card">
+                <h3>Civil Engineering</h3>
+                <p>Explore construction, structural design and infrastructure development.</p>
+            </div>
+
+            <div class="card">
+                <h3>Business Administration</h3>
+                <p>Develop management, leadership, communication and business skills.</p>
+            </div>
+
+            <div class="card">
+                <h3>Information Technology</h3>
+                <p>Learn networking, web development, cybersecurity and information systems.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="facilities" class="section facilities">
+        <h2>College Facilities</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Library</h3>
+                <p>A collection of books, journals, newspapers and digital study materials.</p>
+            </div>
+
+            <div class="card">
+                <h3>Computer Labs</h3>
+                <p>Well-equipped computer laboratories for programming and practical learning.</p>
+            </div>
+
+            <div class="card">
+                <h3>Sports Ground</h3>
+                <p>Facilities for indoor and outdoor sports to support physical fitness.</p>
+            </div>
+
+            <div class="card">
+                <h3>Auditorium</h3>
+                <p>A space for seminars, workshops, cultural programs and college events.</p>
+            </div>
+
+            <div class="card">
+                <h3>Cafeteria</h3>
+                <p>A comfortable place for students to enjoy refreshments and spend time together.</p>
+            </div>
+
+            <div class="card">
+                <h3>Wi-Fi Campus</h3>
+                <p>Internet access to support research, online learning and academic activities.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section why">
+        <h2>Why Choose ABC College?</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Experienced Faculty</h3>
+                <p>Learn from qualified teachers who guide students throughout their academic journey.</p>
+            </div>
+
+            <div class="card">
+                <h3>Practical Learning</h3>
+                <p>Develop real-world skills through laboratory sessions, projects and activities.</p>
+            </div>
+
+            <div class="card">
+                <h3>Career Guidance</h3>
+                <p>Receive support through career counselling, placement preparation and workshops.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section achievements">
+        <h2>Our Achievements</h2>
+        <p>
+            ABC College encourages students to participate in academic,
+            technical and cultural competitions. Our students take part
+            in project exhibitions, sports events, coding competitions
+            and various community activities.
+        </p>
+        <div class="achievement-list">
+            <p>✓ Student participation in national-level competitions</p>
+            <p>✓ Technical project exhibitions and innovation activities</p>
+            <p>✓ Awards in sports and cultural events</p>
+            <p>✓ Career development and skill-building programs</p>
+        </div>
+    </section>
+
+    <section id="events" class="section events">
+        <h2>Latest Events and Activities</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Annual Fest</h3>
+                <p>A celebration of music, dance, creativity and student talent.</p>
+            </div>
+
+            <div class="card">
+                <h3>Technical Workshop</h3>
+                <p>Interactive sessions on programming, technology and innovation.</p>
+            </div>
+
+            <div class="card">
+                <h3>Sports Day</h3>
+                <p>Students participate in exciting indoor and outdoor sports competitions.</p>
+            </div>
+
+            <div class="card">
+                <h3>Career Seminar</h3>
+                <p>Guidance from professionals about career opportunities and future skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="admission" class="section admission">
+        <h2>Admissions Open</h2>
+        <p>
+            Begin your academic journey with ABC College. Students interested
+            in joining our institution can contact the admission department
+            for information about courses, eligibility and the application process.
+        </p>
+        <a href="#contact" class="btn">Enquire Now</a>
+    </section>
+
+    <section class="section student-life">
+        <h2>Student Life</h2>
+        <p>
+            College life is about more than classrooms and examinations.
+            Students get opportunities to join clubs, participate in cultural
+            programs, work on group projects and develop leadership skills.
+        </p>
+        <p>
+            We believe in creating an environment where students can learn,
+            share ideas, make friends and discover their interests.
+        </p>
+    </section>
+
+    <section id="contact" class="section contact">
+        <h2>Contact Us</h2>
+        <p>Have questions about admissions or courses? Get in touch with us.</p>
+        <p><strong>Email:</strong> info@abccollege.edu</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Address:</strong> Punjab, India</p>
+        <p><strong>Office Hours:</strong> Monday to Saturday, 9:00 AM – 4:00 PM</p>
+    </section>
+
+    <footer>
+        <h3>ABC College</h3>
+        <p>Knowledge | Innovation | Excellence</p>
+        <p>Home | About | Courses | Admissions | Contact</p>
+        <p>© 2026 ABC College. All Rights Reserved.</p>
+        <p>Created by Gopal Verma</p>
+    </footer>
+
+</body>
+</html>
