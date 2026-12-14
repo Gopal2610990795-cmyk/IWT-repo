@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Creative Learning Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style-16.css">
+</head>
+<body>
+
+    <header>
+        <h1>Creative Learning Hub</h1>
+        <p>Learn New Skills and Build Your Future</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#resources">Resources</a>
+        <a href="#careers">Careers</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="welcome" id="home">
+        <h2>Welcome to Our Learning Platform</h2>
+        <p>Explore technology, improve your skills and discover new opportunities.</p>
+        <p>Education is the key to personal growth, innovation and a better future.</p>
+        <a href="#courses" class="main-button">Explore Courses</a>
+    </section>
+
+    <section class="highlights">
+        <div>
+            <h2>10+</h2>
+            <p>Learning Topics</p>
+        </div>
+        <div>
+            <h2>5</h2>
+            <p>Popular Categories</p>
+        </div>
+        <div>
+            <h2>24/7</h2>
+            <p>Learning Access</p>
+        </div>
+    </section>
+
+    <section class="courses" id="courses">
+        <h2>Our Popular Courses</h2>
+        <p class="subtitle">Choose a subject and start learning today.</p>
+
+        <div class="course-container">
+
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600" alt="Programming">
+                <h3>Programming</h3>
+                <p>Learn programming concepts, problem-solving and coding using languages like C, C++ and Python.</p>
+                <a href="#contact">Learn More</a>
+            </div>
+
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Web Development">
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS and JavaScript to create attractive and responsive websites.</p>
+                <a href="#contact">Learn More</a>
+            </div>
+
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600" alt="Cybersecurity">
+                <h3>Cybersecurity</h3>
+                <p>Understand online safety, network security and ways to protect digital information.</p>
+                <a href="#contact">Learn More</a>
+            </div>
+
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600" alt="Artificial Intelligence">
+                <h3>Artificial Intelligence</h3>
+                <p>Explore machine learning, intelligent systems and real-world applications of AI.</p>
+                <a href="#contact">Learn More</a>
+            </div>
+
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="Data Science">
+                <h3>Data Science</h3>
+                <p>Learn how to collect, analyse and understand data to solve real-world problems.</p>
+                <a href="#contact">Learn More</a>
+            </div>
+
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=600" alt="Digital Skills">
+                <h3>Digital Skills</h3>
+                <p>Improve computer knowledge, communication, digital productivity and research skills.</p>
+                <a href="#contact">Learn More</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="resources" id="resources">
+        <h2>Learning Resources</h2>
+        <p>Use these resources to improve your knowledge and practice regularly.</p>
+
+        <div class="resource-container">
+            <div class="resource-card">
+                <h3>Programming Practice</h3>
+                <p>Solve coding problems to improve logical thinking and programming skills.</p>
+            </div>
+
+            <div class="resource-card">
+                <h3>Online Tutorials</h3>
+                <p>Learn new concepts through educational videos, articles and interactive lessons.</p>
+            </div>
+
+            <div class="resource-card">
+                <h3>Project Development</h3>
+                <p>Build small projects to apply theoretical knowledge in practical situations.</p>
+            </div>
+
+            <div class="resource-card">
+                <h3>Technical Reading</h3>
+                <p>Read documentation and technology articles to stay updated with new developments.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="careers" id="careers">
+        <h2>Explore Career Opportunities</h2>
+        <p>Technology education can open doors to many exciting career paths.</p>
+
+        <div class="career-container">
+            <div class="career-card">
+                <h3>Software Developer</h3>
+                <p>Design, develop and maintain computer applications and software systems.</p>
+            </div>
+
+            <div class="career-card">
+                <h3>Cybersecurity Analyst</h3>
+                <p>Help organisations protect their systems, networks and sensitive information.</p>
+            </div>
+
+            <div class="career-card">
+                <h3>Data Analyst</h3>
+                <p>Study data, identify patterns and help businesses make informed decisions.</p>
+            </div>
+
+            <div class="career-card">
+                <h3>Web Designer</h3>
+                <p>Create user-friendly websites with attractive layouts and useful features.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>Why Choose Us?</h2>
+
+        <div class="features">
+            <div class="feature">
+                <h3>Easy Learning</h3>
+                <p>Understand difficult topics through simple explanations and examples.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Practical Skills</h3>
+                <p>Improve your knowledge by working on projects and practical activities.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Learn Anytime</h3>
+                <p>Study at your own pace and improve your skills whenever you want.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Career Growth</h3>
+                <p>Develop technical and problem-solving skills for future opportunities.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="study-tips">
+        <h2>Tips for Effective Learning</h2>
+        <ul>
+            <li>Set clear learning goals and follow a regular study schedule.</li>
+            <li>Practise coding and solve problems instead of only reading theory.</li>
+            <li>Take short breaks to maintain concentration.</li>
+            <li>Build projects to test your understanding of concepts.</li>
+            <li>Learn from mistakes and revise difficult topics regularly.</li>
+            <li>Follow trusted educational websites and technical documentation.</li>
+        </ul>
+    </section>
+
+    <section class="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-card">
+            <h3>Who can use this platform?</h3>
+            <p>Students, beginners and anyone interested in learning new skills can explore these topics.</p>
+        </div>
+
+        <div class="faq-card">
+            <h3>Do I need programming experience?</h3>
+            <p>No. Beginners can start with basic programming concepts and gradually move to advanced topics.</p>
+        </div>
+
+        <div class="faq-card">
+            <h3>Why are practical projects important?</h3>
+            <p>Projects help learners apply theoretical concepts, improve problem-solving and gain practical experience.</p>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Start Your Learning Journey</h2>
+        <p>Have questions or suggestions? Get in touch with our learning team.</p>
+        <a href="mailto:learninghub@example.com">Contact Us</a>
+    </section>
+
+    <footer>
+        <p>© 2026 Creative Learning Hub | All Rights Reserved</p>
+        <p>Learn • Practise • Improve • Succeed</p>
+    </footer>
+
+</body>
+</html>
